@@ -1,4 +1,5 @@
 # Asistente de ventas por WhatsApp con IA
+n**Demo en vivo:** https://asistente-ventas-whatsapp.onrender.com (panel: `/panel.html`, clave `demo`). En el plan gratis de Render el primer ingreso puede tardar unos 50 segundos mientras el servidor despierta.
 
 Asistente que **atiende y vende por WhatsApp** para cualquier negocio pequeño: responde con el catálogo real, recomienda productos, arma el pedido con el total exacto, lo registra en un panel y **pasa la conversación a una persona** cuando hace falta.
 
