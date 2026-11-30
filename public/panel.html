@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel del negocio · Asistente de ventas</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="/"><span class="marca-sello" aria-hidden="true">✦</span> Dulce Taller</a>
+    <nav class="navegacion" aria-label="Secciones">
+      <a href="/">Simulador</a>
+      <a href="/panel.html" aria-current="page">Panel del negocio</a>
+    </nav>
+  </header>
+
+  <main class="panel">
+    <span class="etiqueta">Panel del negocio</span>
+    <h1>Pedidos y conversaciones</h1>
+
+    <form class="acceso" id="acceso">
+      <label for="clave">Clave del panel</label>
+      <input id="clave" type="password" autocomplete="current-password" required>
+      <p class="error" id="error-acceso"></p>
+      <button class="boton">Entrar</button>
+      <p class="nota" id="pista-demo" hidden>En esta demo la clave es <b>demo</b>.</p>
+    </form>
+
+    <div id="contenido" hidden>
+      <div class="cifras">
+        <div class="cifra"><span>Pedidos</span><b id="c-pedidos">0</b></div>
+        <div class="cifra"><span>Ventas (sin cancelados)</span><b id="c-ventas">$0</b></div>
+        <div class="cifra alerta"><span>Esperando una persona</span><b id="c-humano">0</b></div>
+      </div>
+      <div class="columnas">
+        <section class="bloque"><h2>Pedidos</h2><div id="pedidos"></div></section>
+        <section class="bloque"><h2>Conversaciones</h2><div id="conversaciones"></div></section>
+      </div>
+    </div>
+  </main>
+  <script src="/formato.js"></script>
+  <script src="/panel.js"></script>
+</body>
+</html>

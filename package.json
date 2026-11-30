@@ -1,0 +1,30 @@
+{
+  "name": "asistente-ventas-whatsapp",
+  "version": "1.0.0",
+  "description": "Asistente de ventas por WhatsApp con IA (Claude) configurable para cualquier negocio: catálogo, pedidos, paso a humano y panel.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "jest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Manuela Córdoba Robledo",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "testEnvironment": "node"
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asistente de ventas por WhatsApp con IA · Demo Dulce Taller</title>
+  <meta name="description" content="Asistente de ventas por WhatsApp con inteligencia artificial: responde con el catálogo real, toma pedidos y pasa a una persona cuando hace falta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="/"><span class="marca-sello" aria-hidden="true">✦</span> Dulce Taller</a>
+    <nav class="navegacion" aria-label="Secciones">
+      <a href="/" aria-current="page">Simulador</a>
+      <a href="/panel.html">Panel del negocio</a>
+    </nav>
+  </header>
+
+  <main class="escenario">
+    <section>
+      <span class="etiqueta">Asistente de ventas con IA</span>
+      <h1>Tu tienda atiende y vende por WhatsApp, <em>incluso cuando no estás.</em></h1>
+      <p class="entrada">Este asistente conoce el catálogo real del negocio, recomienda, arma el pedido con el total exacto y le pasa la conversación a una persona cuando hace falta. Pruébalo aquí como si fueras un cliente de <b>Dulce Taller</b>, una repostería de ejemplo.</p>
+
+      <ol class="pasos">
+        <li><div><strong>Responde con datos reales</strong><span>Precios, horarios y domicilios salen del catálogo del negocio; la IA no puede inventarlos.</span></div></li>
+        <li><div><strong>Toma el pedido completo</strong><span>Suma productos, calcula el total con domicilio y lo registra en el panel.</span></div></li>
+        <li><div><strong>Sabe cuándo pasar a una persona</strong><span>Quejas, pagos o tortas personalizadas llegan al panel y el asistente deja de responder.</span></div></li>
+      </ol>
+
+      <div class="prueba">
+        <p>Prueba con:</p>
+        <div class="sugerencias" id="sugerencias">
+          <button type="button">Necesito una torta para 12 personas el sábado</button>
+          <button type="button">¿Cuánto vale el brownie?</button>
+          <button type="button">¿Hacen domicilios a Envigado?</button>
+          <button type="button">Quiero hablar con una persona</button>
+        </div>
+      </div>
+      <p class="nota">Después abre el <a href="/panel.html">panel del negocio</a> en otra pestaña para ver el pedido y responder como una persona del equipo.</p>
+    </section>
+
+    <section class="telefono" aria-label="Simulador de WhatsApp">
+      <div class="pantalla">
+        <div class="chat-cabecera">
+          <span class="avatar" aria-hidden="true">✦</span>
+          <div><b id="nombre-negocio">Dulce Taller</b><small id="estado">en línea</small></div>
+          <span class="modo" id="modo">…</span>
+        </div>
+        <div class="mensajes" id="mensajes" role="log" aria-live="polite">
+          <p class="aviso">Escribe un mensaje para empezar 👋</p>
+        </div>
+        <form class="redactar" id="formulario">
+          <input id="texto" aria-label="Mensaje" autocomplete="off" maxlength="1000" placeholder="Escribe un mensaje" required>
+          <button id="enviar" aria-label="Enviar">➤</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="/formato.js"></script>
+  <script src="/chat.js"></script>
+</body>
+</html>

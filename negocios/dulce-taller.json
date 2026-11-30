@@ -1,0 +1,33 @@
+{
+  "nombre": "Dulce Taller",
+  "tipo": "repostería artesanal por encargo",
+  "ciudad": "Medellín",
+  "tono": "cálido, cercano y breve, como una persona de la tienda que conoce bien sus productos; tutea al cliente y usa máximo un emoji por mensaje",
+  "horario": "Lunes a sábado de 8:00 a. m. a 7:00 p. m. Domingos y festivos de 9:00 a. m. a 2:00 p. m.",
+  "entrega": {
+    "domicilio": "Domicilio en Medellín y Envigado por $8.000. Los pedidos de tortas se entregan desde el día siguiente.",
+    "recoger": "Se puede recoger en la tienda (Laureles, Medellín) sin costo."
+  },
+  "costoDomicilio": 8000,
+  "pagos": "Transferencia, Nequi o efectivo contra entrega.",
+  "politicas": [
+    "Las tortas personalizadas se encargan con mínimo 24 horas de anticipación.",
+    "Los productos sin azúcar y sin gluten se preparan en la misma cocina: no se garantiza que estén libres de trazas.",
+    "Los cambios en un pedido confirmado se hacen hablando con una persona del equipo."
+  ],
+  "catalogo": [
+    { "id": "torta-chocolate", "nombre": "Torta de chocolate y arequipe", "categoria": "Tortas", "precio": 68000, "detalle": "Para 12 porciones. Bizcocho húmedo de chocolate con arequipe y ganache.", "disponible": true },
+    { "id": "torta-zanahoria", "nombre": "Torta de zanahoria", "categoria": "Tortas", "precio": 62000, "detalle": "Para 12 porciones. Con nueces y crema de queso.", "disponible": true },
+    { "id": "torta-tres-leches", "nombre": "Torta tres leches", "categoria": "Tortas", "precio": 58000, "detalle": "Para 12 porciones. Bañada en tres leches y merengue.", "disponible": true },
+    { "id": "torta-sin-azucar", "nombre": "Torta de almendras sin azúcar", "categoria": "Tortas", "precio": 72000, "detalle": "Para 10 porciones. Endulzada con eritritol.", "disponible": false },
+    { "id": "cupcakes-6", "nombre": "Caja de 6 cupcakes", "categoria": "Postres individuales", "precio": 27000, "detalle": "Sabores surtidos: vainilla, red velvet y chocolate.", "disponible": true },
+    { "id": "brownie", "nombre": "Brownie con nueces", "categoria": "Postres individuales", "precio": 6500, "detalle": "Porción individual.", "disponible": true },
+    { "id": "cheesecake-frutos", "nombre": "Cheesecake de frutos rojos", "categoria": "Postres individuales", "precio": 9500, "detalle": "Porción individual con salsa de mora y fresa.", "disponible": true },
+    { "id": "galletas-avena", "nombre": "Bolsa de 10 galletas de avena", "categoria": "Galletas", "precio": 14000, "detalle": "Avena, pasas y canela.", "disponible": true },
+    { "id": "cafe-origen", "nombre": "Café de origen Jardín, 250 g", "categoria": "Café", "precio": 22000, "detalle": "Molido o en grano, tueste medio.", "disponible": true }
+  ],
+  "preguntasFrecuentes": [
+    { "pregunta": "¿Hacen tortas personalizadas?", "respuesta": "Sí, con 24 horas de anticipación. El diseño y el precio final los confirma una persona del equipo." },
+    { "pregunta": "¿Tienen opciones sin gluten?", "respuesta": "Por ahora no tenemos productos sin gluten en el catálogo." }
+  ]
+}
